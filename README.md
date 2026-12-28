@@ -2,7 +2,7 @@
 
 An offline-first e-commerce **Progressive Web App (PWA)** that offloads compute-heavy offline synchronization tasks (**diffing, checksum hashing, Run-Length Encoding compression, and conflict resolution**) to a **WebAssembly (WASM)** module for fast, predictable reconciliation in the browser.
 
-**Live Demo:** [https://ais-pre-j6rypu5p6tutbzptrkf5lu-819225172500.asia-southeast1.run.app](https://ais-pre-j6rypu5p6tutbzptrkf5lu-819225172500.asia-southeast1.run.app)
+**Live Demo:** [https://shopsync-pwa.ai.studio](https://shopsync-pwa.ai.studio)
 
 ---
 
