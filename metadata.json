@@ -1,0 +1,6 @@
+{
+  "name": "ShopSync PWA",
+  "description": "Progressive Web App offline synchronization demo powered by WebAssembly and IndexedDB for CSE Project 628.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
