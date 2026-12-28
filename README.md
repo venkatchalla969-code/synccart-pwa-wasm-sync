@@ -12,10 +12,10 @@ An offline-first e-commerce **Progressive Web App (PWA)** that offloads compute-
 | :--- | :--- |
 | **Project Title** | Progressive Web App Offline Synchronization via WebAssembly-based Performance Optimization |
 | **Application Name** | **SyncCart** |
-| **Project ID** | Project 628 (CSE Individual Final-Year Project, AY: 2026-27) |
+| **Project ID** | (CSE Individual Final-Year Project, AY: 2026-27) |
 | **Student Name** | Ch.Venkat |
 | **Roll Number** | `23ME1A0511` |
-| **Mentor** | Mr.R.Shiva, Assistant Professor |
+| **Mentor** | Dr.G.Chamundeswari, Professor |
 | **Department** | Department of Computer Science and Engineering |
 | **Institution** | Ramachandra College of Engineering (Autonomous), Eluru-534007, A.P. |
 
